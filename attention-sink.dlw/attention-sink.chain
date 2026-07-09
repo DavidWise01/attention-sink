@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1166
+slug  : attention-sink
+seal  : d63715169f356f8e9ff6dfc5e01e73b2389c82accb27c2c2d241f9d6d1cfe395
+prev  : 8cef32aedc206957f4f78e3fc40144c01f4d16ce6744a5c053629cf14fe38bfa
+link  : ccacd716dff731bb9c1cadc26c6c6c7184aec2ffbc36c3e5577de9bf5d948cb4
+head  : fcbc02b831cfa1c354e5a437e27caadf46bf10b741aa16fa499aa8db36798402
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.

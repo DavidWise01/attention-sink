@@ -1,0 +1,18 @@
+{
+  "badge": "DLW-ATTENTION_SINK",
+  "name": "ATTENTION SINK · SNK",
+  "universe": "THE RULES OF ATTRACTION",
+  "moniker": "⟦ATTENTION SINK · SNK:attention-sink:d63715⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "d63715169f356f8e9ff6dfc5e01e73b2389c82accb27c2c2d241f9d6d1cfe395",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 1166,
+    "prev": "8cef32aedc206957f4f78e3fc40144c01f4d16ce6744a5c053629cf14fe38bfa",
+    "link": "ccacd716dff731bb9c1cadc26c6c6c7184aec2ffbc36c3e5577de9bf5d948cb4",
+    "head": "fcbc02b831cfa1c354e5a437e27caadf46bf10b741aa16fa499aa8db36798402",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
+}
