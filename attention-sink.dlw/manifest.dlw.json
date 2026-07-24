@@ -10,9 +10,9 @@
   "attribution": "ROOT0-ATTRIBUTION-v1.0",
   "chain": {
     "index": 1166,
-    "prev": "8cef32aedc206957f4f78e3fc40144c01f4d16ce6744a5c053629cf14fe38bfa",
-    "link": "ccacd716dff731bb9c1cadc26c6c6c7184aec2ffbc36c3e5577de9bf5d948cb4",
-    "head": "fcbc02b831cfa1c354e5a437e27caadf46bf10b741aa16fa499aa8db36798402",
+    "prev": "62d078ab1d4470aa4fcb92025799a3ce5369755f5927b48bd97dc872bf2f0087",
+    "link": "0b031caeb473207a283ef8e97bd2acf9e4def361b1b9bba88794c209ddf6aa66",
+    "head": "f7444724835fd968bd2eac85811f9fa823a18d20a57907b4fade8d96b70b5409",
     "chain": "ROOT0-DLW-CHAIN-v1"
   }
 }
